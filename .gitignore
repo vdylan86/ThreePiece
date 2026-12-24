@@ -1,0 +1,17 @@
+# Wally packages
+Packages/
+ServerPackages/
+DevPackages/
+
+# Rojo build & sourcemap artifacts
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
